@@ -1,1 +1,3 @@
-console.log("This is for the variable var , let and const");
+const isActive = true;
+const hasValue = false;
+const canEdit = true;
